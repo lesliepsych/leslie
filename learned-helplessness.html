@@ -1,10 +1,90 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
+<html lang="en"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Learned Helplessness — Leslie A. Esperida</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+<title>Learned Helplessness — Leslie A. Esperida</title><meta name="description" content="When repeated adversity teaches us to stop trying — and how we can break free from this psychological trap.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;family=Source+Sans+3:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style id="cms-components">
+  /* ── QUOTE BLOCK ── */
+  .article-quote { margin: 3rem 0; padding: 2rem 2.5rem; background: var(--warm-white); border-radius: 16px; border-left: 4px solid var(--sage); position: relative; }
+  .article-quote::before { content: '\201C'; font-family: 'Playfair Display', serif; font-size: 5rem; color: var(--sage-pale); position: absolute; top: -0.5rem; left: 1.2rem; line-height: 1; }
+  .article-quote blockquote { font-family: 'Playfair Display', serif; font-size: 1.25rem; font-style: italic; color: var(--deep-forest); line-height: 1.6; position: relative; z-index: 1; }
+  .article-quote cite { display: block; margin-top: 0.8rem; font-family: 'Source Sans 3', sans-serif; font-style: normal; font-size: 0.82rem; color: var(--text-light); letter-spacing: 0.06em; }
+
+  /* ── KEY INSIGHT BOX ── */
+  .insight-box { margin: 2.5rem 0; padding: 1.8rem 2rem; background: linear-gradient(135deg, var(--sage-pale), #dfe8d8); border-radius: 16px; border: 1px solid rgba(122,139,111,0.2); }
+  .insight-box-title { font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--deep-forest); margin-bottom: 0.6rem; display: flex; align-items: center; gap: 0.5rem; }
+  .insight-box-title svg { width: 18px; height: 18px; color: var(--sage); }
+  .insight-box p { font-size: 0.95rem !important; color: var(--text-primary) !important; margin-bottom: 0 !important; line-height: 1.75 !important; }
+  .insight-box p + p { margin-top: 0.8rem !important; }
+
+  /* ── NOTE OF CAUTION BOX ── */
+  .tension-box { margin: 2.5rem 0; padding: 1.8rem 2rem; background: linear-gradient(135deg, #f8ede8, #f5e4dd); border-radius: 16px; border: 1px solid rgba(196,120,91,0.2); }
+  .tension-box-title { font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--terracotta); margin-bottom: 0.6rem; display: flex; align-items: center; gap: 0.5rem; }
+  .tension-box-title svg { width: 18px; height: 18px; }
+  .tension-box p { font-size: 0.95rem !important; color: var(--text-primary) !important; margin-bottom: 0 !important; line-height: 1.75 !important; }
+  .tension-box p + p { margin-top: 0.8rem !important; }
+
+  /* ── COMPARISON ── */
+  .comparison-box { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin: 2.5rem 0; }
+  .comparison-card { border-radius: 16px; padding: 2rem; position: relative; }
+  .comparison-card.bad { background: linear-gradient(135deg, #f3e8e2, #f9f0ea); border: 1px solid rgba(196,120,91,0.2); }
+  .comparison-card.good { background: linear-gradient(135deg, var(--sage-pale), #d6e2cf); border: 1px solid rgba(122,139,111,0.25); }
+  .comparison-card h4 { font-family: 'Playfair Display', serif; font-size: 1.15rem; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+  .comparison-card.bad h4 { color: var(--terracotta); }
+  .comparison-card.good h4 { color: var(--deep-forest); }
+  .comparison-card h4 svg { width: 22px; height: 22px; flex-shrink: 0; }
+  .comparison-card ul { list-style: none; }
+  .comparison-card ul li { font-size: 0.92rem; color: var(--text-secondary); padding: 0.5rem 0; padding-left: 1.2rem; position: relative; line-height: 1.6; }
+  .comparison-card.bad ul li::before { content: '\2715'; position: absolute; left: 0; color: var(--terracotta); font-size: 0.75rem; font-weight: 700; top: 0.6rem; }
+  .comparison-card.good ul li::before { content: '\2713'; position: absolute; left: 0; color: var(--sage); font-size: 0.85rem; font-weight: 700; top: 0.55rem; }
+
+  /* ── SCENARIO CARDS ── */
+  .scenario { margin: 2rem 0; padding: 1.5rem 1.8rem; background: var(--warm-white); border-radius: 12px; border: 1px solid rgba(122,139,111,0.1); }
+  .scenario-label { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--terracotta); margin-bottom: 0.5rem; }
+  .scenario-title { font-family: 'Playfair Display', serif; font-size: 1.05rem; color: var(--deep-forest); margin-bottom: 0.6rem; }
+  .scenario p { font-size: 0.92rem !important; margin-bottom: 0.3rem !important; }
+  .scenario strong { color: var(--deep-forest); font-weight: 600; }
+
+  /* ── TIP CARDS ── */
+  .tips-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 2rem 0; }
+  .tip-card { padding: 1.5rem; background: var(--warm-white); border-radius: 12px; border: 1px solid rgba(122,139,111,0.12); transition: all 0.3s; }
+  .tip-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,0.06); }
+  .tip-number { width: 28px; height: 28px; border-radius: 50%; background: var(--sage-pale); color: var(--deep-forest); font-size: 0.78rem; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-bottom: 0.8rem; }
+  .tip-card h4 { font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--deep-forest); margin-bottom: 0.4rem; }
+  .tip-card p { font-size: 0.88rem !important; margin-bottom: 0 !important; line-height: 1.65 !important; }
+
+  /* ── STATS ── */
+  .stat-banner { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem; margin: 2.5rem 0; padding: 2rem; background: var(--deep-forest); border-radius: 16px; text-align: center; position: relative; overflow: hidden; }
+  .stat-banner::before { content: ''; position: absolute; top: -40%; left: -10%; width: 200px; height: 200px; border-radius: 50%; background: radial-gradient(circle, rgba(122,139,111,0.25) 0%, transparent 70%); }
+  .stat-item { position: relative; z-index: 1; }
+  .stat-number { font-family: 'Playfair Display', serif; font-size: 2.2rem; font-weight: 700; color: var(--sage-light); line-height: 1; margin-bottom: 0.3rem; }
+  .stat-label { font-size: 0.78rem; color: rgba(255,255,255,0.55); font-weight: 400; line-height: 1.4; }
+
+  /* ── DIVIDER ── */
+  .section-ornament { text-align: center; margin: 2.5rem 0; color: var(--sage-light); letter-spacing: 0.5em; font-size: 0.65rem; }
+
+  /* ── PICTURES ── */
+  .cms-figure { margin: 2.5rem 0; text-align: center; }
+  .cms-figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
+  .cms-figure.cms-w-70 img { width: 70%; }
+  .cms-figure.cms-w-45 img { width: 45%; }
+  .cms-figure figcaption { font-size: 0.85rem; color: var(--text-light); margin-top: 0.8rem; font-style: italic; }
+
+  /* ── LISTS, LINKS, SMALL TEXT ── */
+  .article-container > ul, .article-container > ol, .cms-body > ul, .cms-body > ol { margin: 0 0 1.6rem 1.5rem; color: var(--text-secondary); font-size: 1.08rem; line-height: 1.9; font-weight: 300; }
+  .article-container > ul li, .article-container > ol li, .cms-body > ul li, .cms-body > ol li { margin-bottom: 0.4rem; padding-left: 0.3rem; }
+  .article-container > ul li::marker, .cms-body > ul li::marker { color: var(--sage); }
+  .article-container > ol li::marker, .cms-body > ol li::marker { color: var(--sage); font-weight: 600; }
+  .article-container a:not(.btn) { color: var(--terracotta); text-decoration: underline; text-underline-offset: 3px; }
+  .article-container .cms-small { font-size: 0.92rem !important; color: var(--text-light) !important; }
+
+  @media (max-width: 768px) {
+    .comparison-box, .tips-grid { grid-template-columns: 1fr; }
+    .stat-banner { grid-template-columns: 1fr; gap: 1.5rem; }
+    .cms-figure.cms-w-70 img, .cms-figure.cms-w-45 img { width: 100%; }
+  }
+</style>
 <style>
   :root {
     --sage: #7A8B6F;
@@ -586,6 +666,9 @@
     .experiment-header { flex-direction: column; text-align: center; }
   }
 </style>
+<style id="cms-theme"></style><script type="application/json" id="cms-post">
+{"version":1,"card":{"title":"Learned Helplessness","summary":"When repeated adversity teaches us to stop trying — and how we can break free from this psychological trap.","category":"Behavioral Science","icon":"current","color":"current","titleAuto":true,"summaryAuto":false,"categoryAuto":false,"show":true},"design":{"colors":{}},"readAuto":true}
+</script>
 </head>
 <body>
 
@@ -610,18 +693,18 @@
     <h1>Learned <em>Helplessness</em></h1>
     <div class="blog-meta">
       <div class="blog-meta-item">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 1 0-16 0"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"></circle><path d="M20 21a8 8 0 1 0-16 0"></path></svg>
         Leslie A. Esperida
       </div>
       <div class="divider-dot"></div>
       <div class="blog-meta-item">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
-        December 27, 2026
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg>
+        December 27, 2025
       </div>
       <div class="divider-dot"></div>
       <div class="blog-meta-item">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-        10 min read
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
+        9 min read
       </div>
     </div>
   </div>
@@ -652,7 +735,7 @@
     <div class="experiment-header">
       <div class="experiment-icon dog">🐕</div>
       <div class="experiment-header-text">
-        <h3>Seligman & Maier's Dog Experiment</h3>
+        <h3>Seligman &amp; Maier's Dog Experiment</h3>
         <div class="experiment-subtitle">University of Pennsylvania, 1967</div>
       </div>
     </div>
@@ -727,7 +810,7 @@
 
   <div class="insight-box reveal">
     <div class="insight-box-title">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a7 7 0 0 1 7 7c0 2.4-1.2 4.5-3 5.7V17a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-2.3C6.2 13.5 5 11.4 5 9a7 7 0 0 1 7-7z"/><path d="M10 22h4"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a7 7 0 0 1 7 7c0 2.4-1.2 4.5-3 5.7V17a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-2.3C6.2 13.5 5 11.4 5 9a7 7 0 0 1 7-7z"></path><path d="M10 22h4"></path></svg>
       Key Insight
     </div>
     <p>We are all, in some way, the elephant. The "ropes" in our lives — past failures, critical voices, traumatic experiences — may no longer have power over us. But if we never test them again, we will never know that we've already outgrown them.</p>
@@ -767,7 +850,7 @@
     </div>
     <div class="impact-card">
       <div class="impact-card-icon">🏥</div>
-      <h4>In Health & Wellness</h4>
+      <h4>In Health &amp; Wellness</h4>
       <p>After multiple failed diets or exercise programs, a person may conclude that getting healthy is impossible for them specifically. They stop trying entirely, not because the path doesn't exist, but because they no longer believe they can walk it.</p>
     </div>
   </div>
@@ -780,7 +863,7 @@
 
   <div class="signs-box reveal">
     <h4>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v4M12 16h.01"></path></svg>
       Common Signs of Learned Helplessness
     </h4>
     <ul>
@@ -836,7 +919,7 @@
 
   <div class="insight-box reveal">
     <div class="insight-box-title">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a7 7 0 0 1 7 7c0 2.4-1.2 4.5-3 5.7V17a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-2.3C6.2 13.5 5 11.4 5 9a7 7 0 0 1 7-7z"/><path d="M10 22h4"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a7 7 0 0 1 7 7c0 2.4-1.2 4.5-3 5.7V17a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-2.3C6.2 13.5 5 11.4 5 9a7 7 0 0 1 7-7z"></path><path d="M10 22h4"></path></svg>
       From Helplessness to Hope
     </div>
     <p>Martin Seligman himself eventually shifted his life's work from studying helplessness to studying its opposite — <strong>learned optimism</strong>. His research showed that just as we can learn to be helpless, we can learn to be hopeful. Optimism, like helplessness, is a skill. And it can be practiced, strengthened, and made into a habit.</p>
@@ -891,9 +974,8 @@
       <li><a href="index.html#blog">Blog</a></li>
     </ul>
   </div>
-  <div class="footer-copy">&copy; 2026 Leslie A. Esperida. All rights reserved. &nbsp;|&nbsp; Mental Health Advocacy</div>
+  <div class="footer-copy">© 2026 Leslie A. Esperida. All rights reserved. &nbsp;|&nbsp; Mental Health Advocacy</div>
 </footer>
-
 <script>
   // Nav scroll
   const nav = document.getElementById('navbar');
@@ -919,5 +1001,4 @@
   document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 </script>
 
-</body>
-</html>
+</body></html>
